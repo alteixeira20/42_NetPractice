@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Subnetting-264653?style=for-the-badge&logo=hubspot&logoColor=white" alt="Subnetting badge">
   <img src="https://img.shields.io/badge/Static%20Routing-2A9D8F?style=for-the-badge&logo=databricks&logoColor=white" alt="Static Routing badge">
 </p>
-<h1 align="center">42 NetPractice/h1>
+<h1 align="center">42 NetPractice</h1>
 <p align="center">Ten browser exercises that teach IPv4 basics, static routing, and how to read network error logs.</p>
 
 1. [At a Glance](#at-a-glance)
